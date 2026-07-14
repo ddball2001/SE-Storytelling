@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "se-storytelling-intake-client-side-solution",
+    "id": "08d0c85c-90e8-4802-938e-5d897365c372",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "undefined"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "SE Storytelling Bounty Program intake form"
+      },
+      "longDescription": {
+        "default": "Collects SE Storytelling Bounty Program submissions (SE info, business unit, presentation-expectation answers, and video upload) into a SharePoint list and video library."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "se-storytelling-intake Feature",
+        "description": "Deploys the SE Storytelling Intake web part.",
+        "id": "bf1fda82-4f83-49d6-9243-660e34566e3f",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/se-storytelling-intake.sppkg"
+  }
+}

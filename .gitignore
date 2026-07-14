@@ -1,0 +1,36 @@
+# Logs
+*.log
+
+# Dependency directories
+node_modules
+
+# Build generated files
+dist
+lib
+release
+solution
+temp
+*.sppkg
+
+# Coverage directory used by tools like istanbul
+coverage
+.nyc_output
+
+# OSX
+.DS_Store
+
+# Rush / Heft
+.heft
+.rush
+
+# Visual Studio files
+.ntvs_analysis.dat
+.vs
+bin
+obj
+
+# Resx Generated Code
+*.resx.ts
+
+# Styles Generated Code
+*.scss.ts

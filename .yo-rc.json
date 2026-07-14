@@ -1,0 +1,14 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "version": "1.20.0",
+    "libraryName": "se-storytelling-intake",
+    "libraryId": "08d0c85c-90e8-4802-938e-5d897365c372",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "se-storytelling-intake",
+    "solutionShortDescription": "SE Storytelling Bounty Program intake form",
+    "template": "webpart",
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "se-storytelling-intake",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=18.17.1 <19.0.0 || >=22.14.0 <23.0.0"
+  },
+  "main": "lib/index.js",
+  "scripts": {
+    "build": "gulp bundle --ship",
+    "package-solution": "gulp package-solution --ship",
+    "clean": "gulp clean",
+    "serve": "gulp serve --nobrowser"
+  },
+  "dependencies": {
+    "@microsoft/sp-core-library": "1.23.2",
+    "@microsoft/sp-component-base": "1.23.2",
+    "@microsoft/sp-property-pane": "1.23.2",
+    "@microsoft/sp-webpart-base": "1.23.2",
+    "@microsoft/sp-lodash-subset": "1.23.2",
+    "@microsoft/sp-office-ui-fabric-core": "1.23.2",
+    "@pnp/sp": "^3.26.0",
+    "@fluentui/react": "^8.106.4",
+    "react": "17.0.1",
+    "react-dom": "17.0.1",
+    "tslib": "2.3.1"
+  },
+  "devDependencies": {
+    "@microsoft/sp-build-web": "1.23.2",
+    "@microsoft/sp-module-interfaces": "1.23.2",
+    "@microsoft/eslint-plugin-spfx": "1.23.2",
+    "@microsoft/eslint-config-spfx": "1.23.2",
+    "@microsoft/rush-stack-compiler-5.3": "0.1.0",
+    "@rushstack/eslint-config": "4.3.0",
+    "@typescript-eslint/parser": "8.56.1",
+    "@types/react": "17.0.45",
+    "@types/react-dom": "17.0.17",
+    "@types/webpack-env": "~1.15.2",
+    "ajv": "8.18.0",
+    "eslint": "8.57.0",
+    "eslint-plugin-react-hooks": "5.2.0",
+    "gulp": "4.0.2",
+    "typescript": "~5.3.3"
+  }
+}

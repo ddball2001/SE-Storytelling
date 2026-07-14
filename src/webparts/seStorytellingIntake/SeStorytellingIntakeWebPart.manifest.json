@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "57c7b880-1b05-4529-ab3f-b209d2f42b65",
+  "alias": "SeStorytellingIntakeWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": { "default": "Other" },
+      "title": { "default": "SE Storytelling Intake" },
+      "description": {
+        "default": "Intake form for the SE Storytelling Bounty Program: submitter info, business unit, presentation-expectation answers, and chunked video upload."
+      },
+      "officeFabricIconFontName": "Video",
+      "properties": {
+        "listName": "SE Storytelling Submissions",
+        "libraryName": "SE Storytelling Videos",
+        "submissionDeadlineIso": "2026-08-31",
+        "maxFileSizeMB": "4096"
+      }
+    }
+  ]
+}
